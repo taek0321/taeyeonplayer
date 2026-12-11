@@ -11,6 +11,9 @@ const MUSIC_PARTS = {
 };
 
 const SONGS = [
+  {"file": "Parachute_Live Clip_2026.mp3", "title": "Parachute", "original": "TAEYEON", "year": 2026, "program": "Live Clip", "added": "2026-12-12"},
+  {"file": "Unspecial_Live Clip_2026.mp3", "title": "Unspecial", "original": "TAEYEON", "year": 2026, "program": "Live Clip", "added": "2026-12-12"},
+  {"file": "In My Head_Live Clip_2026.mp3", "title": "In My Head", "original": "TAEYEON", "year": 2026, "program": "Live Clip", "added": "2026-12-12"},
   {"file": "Panorama at TIMA_Live Performance_2026.mp3", "title": "Panorama at TIMA", "original": "TAEYEON", "year": 2026, "program": "Live Performance", "added": "2026-11-15"},
   {"file": "Love Is All I Know.mp3", "title": "Love Is All I Know", "original": "Sim Soo-bong", "year": 2019, "program": "Begin Again 3"},
   {"file": "Time Spent Walking Through Memories.mp3", "title": "Time Walking On Memory", "original": "Nell", "year": 2019, "program": "Begin Again 3"},
